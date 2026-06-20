@@ -63,7 +63,7 @@ def parse_edge(text: str, size: int):
 
 def show_board(output, board: Board, lang: str) -> None:
     write(output, board.render_text())
-    write(output, f"  A (You)={board.scores[0]}    B (AI)={board.scores[1]}")
+    write(output, t(lang, "scores_display", you=board.scores[0], ai=board.scores[1]))
 
 
 def play_round(
